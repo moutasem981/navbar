@@ -1,0 +1,16 @@
+:root{
+    --maincolor:#A52A2A;
+
+}
+.bg-body-brown{
+    background-color:var(--maincolor);
+}
+
+.nav-link{
+    color:#fff;
+    transition: 1s;
+}
+.navbar-nav .nav-item :hover{
+    color: crimson;
+    transform: scale(1.2);
+}

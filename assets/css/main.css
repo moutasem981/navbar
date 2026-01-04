@@ -12,5 +12,9 @@
 }
 .navbar-nav .nav-item :hover{
     color: crimson;
-    transform: scale(1.2);
+}
+@media (max-width: 992px) {
+     .btn-light{
+       display: none;
+    }
 }
